@@ -1,0 +1,8 @@
+# Database (contains staff logins and patient data)
+aaswas.db
+
+# Python cache
+__pycache__/
+
+# API keys (needed later in the main project)
+.env
